@@ -2,7 +2,7 @@
 
 A dashboard measuring how employees at a simulated company ("Summit RV", 390 employees) adopted internal AI tools, and how well three customer-facing AI agents performed, over 13 weeks (Sep 7 to Dec 6, 2026). Built with Snowflake SQL and Snowsight.
 
-<img src="Screenshots/SummitRVAI Dashboard Screenshot.png" alt="Dashboard" width="800">
+<img src="SummitRVAI%20Dashboard%20Screenshot.png" alt="Dashboard" width="800">
 
 ## Data
 
