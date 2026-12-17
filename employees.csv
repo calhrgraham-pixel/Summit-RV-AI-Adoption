@@ -1,0 +1,391 @@
+employee_id,department,location,role
+E0001,Sales,Chicago HQ,Sales Manager
+E0002,Sales,Chicago HQ,Sales Manager
+E0003,Sales,Nashville,Sales Associate
+E0004,Sales,Denver,Sales Manager
+E0005,Sales,Phoenix,Sales Manager
+E0006,Sales,Lincolnshire,Sales Associate
+E0007,Sales,Dallas,Sales Manager
+E0008,Sales,Lincolnshire,Sales Manager
+E0009,Sales,Orlando,Sales Manager
+E0010,Sales,Denver,Sales Associate
+E0011,Sales,Chicago HQ,Sales Manager
+E0012,Sales,Nashville,Sales Associate
+E0013,Sales,Denver,Sales Manager
+E0014,Sales,Chicago HQ,Sales Manager
+E0015,Sales,Denver,Sales Manager
+E0016,Sales,Phoenix,Sales Associate
+E0017,Sales,Nashville,Sales Associate
+E0018,Sales,Nashville,Sales Associate
+E0019,Sales,Lincolnshire,Sales Manager
+E0020,Sales,Phoenix,Sales Manager
+E0021,Sales,Orlando,Sales Manager
+E0022,Sales,Denver,Sales Associate
+E0023,Sales,Dallas,Sales Manager
+E0024,Sales,Phoenix,Sales Associate
+E0025,Sales,Nashville,Sales Manager
+E0026,Sales,Chicago HQ,Sales Associate
+E0027,Sales,Chicago HQ,Sales Associate
+E0028,Sales,Lincolnshire,Sales Associate
+E0029,Sales,Phoenix,Sales Associate
+E0030,Sales,Phoenix,Sales Manager
+E0031,Sales,Denver,Sales Associate
+E0032,Sales,Chicago HQ,Sales Manager
+E0033,Sales,Dallas,Sales Manager
+E0034,Sales,Phoenix,Sales Manager
+E0035,Sales,Denver,Sales Manager
+E0036,Sales,Denver,Sales Manager
+E0037,Sales,Lincolnshire,Sales Associate
+E0038,Sales,Denver,Sales Manager
+E0039,Sales,Orlando,Sales Associate
+E0040,Sales,Chicago HQ,Sales Associate
+E0041,Sales,Chicago HQ,Sales Associate
+E0042,Sales,Lincolnshire,Sales Manager
+E0043,Sales,Chicago HQ,Sales Manager
+E0044,Sales,Denver,Sales Associate
+E0045,Sales,Orlando,Sales Manager
+E0046,Sales,Lincolnshire,Sales Manager
+E0047,Sales,Lincolnshire,Sales Manager
+E0048,Sales,Nashville,Sales Associate
+E0049,Sales,Dallas,Sales Manager
+E0050,Sales,Chicago HQ,Sales Manager
+E0051,Sales,Nashville,Sales Associate
+E0052,Sales,Denver,Sales Manager
+E0053,Sales,Chicago HQ,Sales Manager
+E0054,Sales,Nashville,Sales Associate
+E0055,Sales,Phoenix,Sales Manager
+E0056,Sales,Dallas,Sales Manager
+E0057,Sales,Chicago HQ,Sales Associate
+E0058,Sales,Chicago HQ,Sales Manager
+E0059,Sales,Denver,Sales Associate
+E0060,Sales,Denver,Sales Associate
+E0061,Sales,Chicago HQ,Sales Associate
+E0062,Sales,Lincolnshire,Sales Manager
+E0063,Sales,Phoenix,Sales Associate
+E0064,Sales,Dallas,Sales Manager
+E0065,Sales,Lincolnshire,Sales Associate
+E0066,Sales,Nashville,Sales Manager
+E0067,Sales,Phoenix,Sales Manager
+E0068,Sales,Dallas,Sales Associate
+E0069,Sales,Chicago HQ,Sales Associate
+E0070,Sales,Dallas,Sales Manager
+E0071,Sales,Nashville,Sales Manager
+E0072,Sales,Dallas,Sales Associate
+E0073,Sales,Dallas,Sales Associate
+E0074,Sales,Chicago HQ,Sales Manager
+E0075,Sales,Orlando,Sales Manager
+E0076,Sales,Chicago HQ,Sales Manager
+E0077,Sales,Chicago HQ,Sales Manager
+E0078,Sales,Chicago HQ,Sales Associate
+E0079,Sales,Chicago HQ,Sales Associate
+E0080,Sales,Chicago HQ,Sales Manager
+E0081,Sales,Phoenix,Sales Associate
+E0082,Sales,Phoenix,Sales Manager
+E0083,Sales,Lincolnshire,Sales Associate
+E0084,Sales,Nashville,Sales Manager
+E0085,Sales,Orlando,Sales Associate
+E0086,Sales,Denver,Sales Associate
+E0087,Sales,Dallas,Sales Associate
+E0088,Sales,Chicago HQ,Sales Manager
+E0089,Sales,Orlando,Sales Associate
+E0090,Sales,Lincolnshire,Sales Associate
+E0091,Sales,Phoenix,Sales Manager
+E0092,Sales,Nashville,Sales Associate
+E0093,Sales,Denver,Sales Manager
+E0094,Sales,Denver,Sales Associate
+E0095,Sales,Dallas,Sales Manager
+E0096,Service,Dallas,Service Technician
+E0097,Service,Lincolnshire,Service Advisor
+E0098,Service,Chicago HQ,Service Technician
+E0099,Service,Nashville,Service Advisor
+E0100,Service,Lincolnshire,Service Advisor
+E0101,Service,Lincolnshire,Service Technician
+E0102,Service,Chicago HQ,Service Technician
+E0103,Service,Chicago HQ,Service Technician
+E0104,Service,Dallas,Service Technician
+E0105,Service,Phoenix,Service Technician
+E0106,Service,Lincolnshire,Service Technician
+E0107,Service,Dallas,Service Advisor
+E0108,Service,Dallas,Service Technician
+E0109,Service,Lincolnshire,Service Technician
+E0110,Service,Nashville,Service Advisor
+E0111,Service,Denver,Service Technician
+E0112,Service,Lincolnshire,Service Advisor
+E0113,Service,Denver,Service Advisor
+E0114,Service,Chicago HQ,Service Technician
+E0115,Service,Denver,Service Technician
+E0116,Service,Orlando,Service Advisor
+E0117,Service,Dallas,Service Advisor
+E0118,Service,Denver,Service Advisor
+E0119,,Dallas,Service Advisor
+E0120,Service,Phoenix,Service Technician
+E0121,Service,Chicago HQ,Service Technician
+E0122,Service,Denver,Service Advisor
+E0123,Service,Chicago HQ,Service Technician
+E0124,Service,Denver,Service Advisor
+E0125,Service,Orlando,Service Technician
+E0126,Service,Nashville,Service Technician
+E0127,Service,Lincolnshire,Service Advisor
+E0128,Service,Denver,Service Advisor
+E0129,Service,Lincolnshire,Service Advisor
+E0130,Service,Chicago HQ,Service Advisor
+E0131,Service,Lincolnshire,Service Advisor
+E0132,Service,Dallas,Service Technician
+E0133,Service,Orlando,Service Advisor
+E0134,Service,Lincolnshire,Service Technician
+E0135,Service,Orlando,Service Technician
+E0136,Service,Nashville,Service Advisor
+E0137,Service,Chicago HQ,Service Technician
+E0138,Service,Chicago HQ,Service Technician
+E0139,Service,Phoenix,Service Technician
+E0140,Service,Chicago HQ,Service Technician
+E0141,Service,Phoenix,Service Technician
+E0142,Service,Phoenix,Service Technician
+E0143,Service,Denver,Service Technician
+E0144,Service,Denver,Service Technician
+E0145,Service,Dallas,Service Technician
+E0146,Service,Nashville,Service Advisor
+E0147,Service,Denver,Service Technician
+E0148,Service,Orlando,Service Technician
+E0149,Service,Denver,Service Advisor
+E0150,Service,Dallas,Service Technician
+E0151,Service,Orlando,Service Advisor
+E0152,Service,Dallas,Service Advisor
+E0153,Service,Dallas,Service Technician
+E0154,Service,Orlando,Service Advisor
+E0155,Service,Denver,Service Advisor
+E0156,Service,Nashville,Service Advisor
+E0157,Service,Lincolnshire,Service Technician
+E0158,Service,Phoenix,Service Technician
+E0159,Service,Chicago HQ,Service Advisor
+E0160,Service,Orlando,Service Technician
+E0161,Service,Lincolnshire,Service Technician
+E0162,Service,Orlando,Service Advisor
+E0163,Service,Denver,Service Advisor
+E0164,Service,Denver,Service Technician
+E0165,Service,Nashville,Service Technician
+E0166,Service,Phoenix,Service Technician
+E0167,Service,Orlando,Service Technician
+E0168,Service,Phoenix,Service Technician
+E0169,Service,Orlando,Service Technician
+E0170,Service,Orlando,Service Technician
+E0171,Service,Nashville,Service Advisor
+E0172,Service,Chicago HQ,Service Advisor
+E0173,Service,Lincolnshire,Service Technician
+E0174,Service,Lincolnshire,Service Advisor
+E0175,Service,Chicago HQ,Service Advisor
+E0176,Parts,Lincolnshire,Parts Specialist
+E0177,Parts,Orlando,Parts Specialist
+E0178,Parts,Denver,Parts Specialist
+E0179,Parts,Phoenix,Parts Specialist
+E0180,Parts,Orlando,Parts Specialist
+E0181,Parts,Phoenix,Parts Specialist
+E0182,Parts,Orlando,Parts Specialist
+E0183,Parts,Phoenix,Parts Specialist
+E0184,Parts,Chicago HQ,Parts Specialist
+E0185,Parts,Chicago HQ,Parts Specialist
+E0186,Parts,Chicago HQ,Parts Specialist
+E0187,Parts,Chicago HQ,Parts Specialist
+E0188,Parts,Lincolnshire,Parts Specialist
+E0189,Parts,Lincolnshire,Parts Specialist
+E0190,Parts,Chicago HQ,Parts Specialist
+E0191,Parts,Dallas,Parts Specialist
+E0192,Parts,Denver,Parts Specialist
+E0193,Parts,Chicago HQ,Parts Specialist
+E0194,Parts,Chicago HQ,Parts Specialist
+E0195,Parts,Dallas,Parts Specialist
+E0196,Parts,Lincolnshire,Parts Specialist
+E0197,Parts,Orlando,Parts Specialist
+E0198,Parts,Nashville,Parts Specialist
+E0199,Parts,Chicago HQ,Parts Specialist
+E0200,Parts,Chicago HQ,Parts Specialist
+E0201,Parts,Denver,Parts Specialist
+E0202,Parts,Phoenix,Parts Specialist
+E0203,Parts,Lincolnshire,Parts Specialist
+E0204,Parts,Dallas,Parts Specialist
+E0205,Parts,Chicago HQ,Parts Specialist
+E0206,Parts,Dallas,Parts Specialist
+E0207,Parts,Chicago HQ,Parts Specialist
+E0208,Parts,Phoenix,Parts Specialist
+E0209,Parts,Orlando,Parts Specialist
+E0210,Parts,Dallas,Parts Specialist
+E0211,Parts,Lincolnshire,Parts Specialist
+E0212,,Chicago HQ,Parts Specialist
+E0213,Parts,Orlando,Parts Specialist
+E0214,Parts,Dallas,Parts Specialist
+E0215,Parts,Dallas,Parts Specialist
+E0216,Parts,Chicago HQ,Parts Specialist
+E0217,Parts,Chicago HQ,Parts Specialist
+E0218,Parts,Chicago HQ,Parts Specialist
+E0219,Parts,Lincolnshire,Parts Specialist
+E0220,,Orlando,Parts Specialist
+E0221,Finance,Nashville,F&I Manager
+E0222,Finance,Nashville,F&I Manager
+E0223,Finance,Nashville,F&I Manager
+E0224,Finance,Denver,F&I Manager
+E0225,Finance,Chicago HQ,Finance Analyst
+E0226,Finance,Lincolnshire,Finance Analyst
+E0227,Finance,Phoenix,F&I Manager
+E0228,Finance,Orlando,Finance Analyst
+E0229,Finance,Phoenix,F&I Manager
+E0230,Finance,Chicago HQ,F&I Manager
+E0231,Finance,Dallas,F&I Manager
+E0232,Finance,Chicago HQ,Finance Analyst
+E0233,Finance,Chicago HQ,F&I Manager
+E0234,Finance,Phoenix,Finance Analyst
+E0235,Finance,Lincolnshire,F&I Manager
+E0236,Finance,Chicago HQ,F&I Manager
+E0237,Finance,Denver,F&I Manager
+E0238,Finance,Dallas,F&I Manager
+E0239,Finance,Dallas,F&I Manager
+E0240,Finance,Phoenix,F&I Manager
+E0241,Finance,Nashville,F&I Manager
+E0242,Finance,Phoenix,Finance Analyst
+E0243,Finance,Phoenix,F&I Manager
+E0244,Finance,Orlando,Finance Analyst
+E0245,Finance,Lincolnshire,Finance Analyst
+E0246,Finance,Chicago HQ,Finance Analyst
+E0247,Finance,Chicago HQ,F&I Manager
+E0248,Finance,Orlando,Finance Analyst
+E0249,Finance,Denver,F&I Manager
+E0250,Finance,Phoenix,Finance Analyst
+E0251,Finance,Nashville,F&I Manager
+E0252,Finance,Dallas,F&I Manager
+E0253,Finance,Chicago HQ,F&I Manager
+E0254,Finance,Denver,F&I Manager
+E0255,Finance,Chicago HQ,F&I Manager
+E0256,Marketing,Dallas,Marketing Specialist
+E0257,Marketing,Phoenix,Marketing Specialist
+E0258,Marketing,Phoenix,Marketing Specialist
+E0259,Marketing,Lincolnshire,Marketing Specialist
+E0260,Marketing,Chicago HQ,Marketing Specialist
+E0261,Marketing,Lincolnshire,Marketing Specialist
+E0262,Marketing,Lincolnshire,Marketing Specialist
+E0263,Marketing,Lincolnshire,Marketing Specialist
+E0264,Marketing,Denver,Marketing Specialist
+E0265,Marketing,Dallas,Marketing Specialist
+E0266,Marketing,Dallas,Marketing Specialist
+E0267,Marketing,Phoenix,Marketing Specialist
+E0268,Marketing,Orlando,Marketing Specialist
+E0269,Marketing,Chicago HQ,Marketing Specialist
+E0270,Marketing,Phoenix,Marketing Specialist
+E0271,Marketing,Chicago HQ,Marketing Specialist
+E0272,Marketing,Chicago HQ,Marketing Specialist
+E0273,Marketing,Phoenix,Marketing Specialist
+E0274,Marketing,Dallas,Marketing Specialist
+E0275,Marketing,Chicago HQ,Marketing Specialist
+E0276,Marketing,Phoenix,Marketing Specialist
+E0277,Marketing,Denver,Marketing Specialist
+E0278,Marketing,Denver,Marketing Specialist
+E0279,Marketing,Nashville,Marketing Specialist
+E0280,Marketing,Lincolnshire,Marketing Specialist
+E0281,IT,Lincolnshire,IT Analyst
+E0282,IT,Orlando,IT Analyst
+E0283,IT,Denver,IT Analyst
+E0284,IT,Lincolnshire,Software Engineer
+E0285,IT,Chicago HQ,IT Analyst
+E0286,IT,Chicago HQ,Software Engineer
+E0287,IT,Lincolnshire,IT Analyst
+E0288,IT,Chicago HQ,Software Engineer
+E0289,IT,Lincolnshire,Software Engineer
+E0290,IT,Phoenix,Software Engineer
+E0291,IT,Lincolnshire,Software Engineer
+E0292,IT,Phoenix,IT Analyst
+E0293,IT,Phoenix,IT Analyst
+E0294,IT,Nashville,IT Analyst
+E0295,IT,Orlando,IT Analyst
+E0296,IT,Chicago HQ,Software Engineer
+E0297,IT,Chicago HQ,IT Analyst
+E0298,,Denver,Software Engineer
+E0299,IT,Dallas,IT Analyst
+E0300,IT,Chicago HQ,IT Analyst
+E0301,IT,Nashville,IT Analyst
+E0302,IT,Chicago HQ,IT Analyst
+E0303,IT,Chicago HQ,Software Engineer
+E0304,IT,Chicago HQ,IT Analyst
+E0305,IT,Phoenix,IT Analyst
+E0306,IT,Denver,Software Engineer
+E0307,IT,Nashville,Software Engineer
+E0308,IT,Orlando,IT Analyst
+E0309,IT,Nashville,IT Analyst
+E0310,IT,Lincolnshire,Software Engineer
+E0311,HR,Nashville,HR Generalist
+E0312,HR,Chicago HQ,HR Generalist
+E0313,HR,Orlando,HR Generalist
+E0314,HR,Denver,HR Generalist
+E0315,HR,Dallas,HR Generalist
+E0316,HR,Orlando,HR Generalist
+E0317,,Dallas,HR Generalist
+E0318,HR,Denver,HR Generalist
+E0319,,Lincolnshire,HR Generalist
+E0320,HR,Lincolnshire,HR Generalist
+E0321,HR,Dallas,HR Generalist
+E0322,HR,Chicago HQ,HR Generalist
+E0323,HR,Lincolnshire,HR Generalist
+E0324,HR,Lincolnshire,HR Generalist
+E0325,HR,Orlando,HR Generalist
+E0326,HR,Chicago HQ,HR Generalist
+E0327,HR,Dallas,HR Generalist
+E0328,HR,Chicago HQ,HR Generalist
+E0329,HR,Chicago HQ,HR Generalist
+E0330,HR,Chicago HQ,HR Generalist
+E0331,Operations,Chicago HQ,Store Manager
+E0332,Operations,Orlando,Operations Coordinator
+E0333,Operations,Phoenix,Store Manager
+E0334,Operations,Denver,Store Manager
+E0335,Operations,Denver,Store Manager
+E0336,Operations,Dallas,Store Manager
+E0337,Operations,Phoenix,Store Manager
+E0338,Operations,Chicago HQ,Store Manager
+E0339,Operations,Phoenix,Operations Coordinator
+E0340,Operations,Chicago HQ,Store Manager
+E0341,Operations,Chicago HQ,Store Manager
+E0342,Operations,Dallas,Operations Coordinator
+E0343,Operations,Denver,Store Manager
+E0344,Operations,Chicago HQ,Operations Coordinator
+E0345,Operations,Orlando,Operations Coordinator
+E0346,Operations,Lincolnshire,Operations Coordinator
+E0347,Operations,Lincolnshire,Store Manager
+E0348,Operations,Phoenix,Operations Coordinator
+E0349,Operations,Nashville,Store Manager
+E0350,Operations,Orlando,Store Manager
+E0351,Operations,Denver,Store Manager
+E0352,Operations,Chicago HQ,Store Manager
+E0353,Operations,Dallas,Store Manager
+E0354,Operations,Chicago HQ,Operations Coordinator
+E0355,Operations,Chicago HQ,Store Manager
+E0356,Operations,Chicago HQ,Operations Coordinator
+E0357,Operations,Phoenix,Store Manager
+E0358,Operations,Orlando,Operations Coordinator
+E0359,Operations,Chicago HQ,Operations Coordinator
+E0360,Operations,Dallas,Operations Coordinator
+E0361,Operations,Orlando,Store Manager
+E0362,Operations,Chicago HQ,Store Manager
+E0363,Operations,Chicago HQ,Operations Coordinator
+E0364,Operations,Nashville,Store Manager
+E0365,Operations,Denver,Operations Coordinator
+E0366,Operations,Nashville,Operations Coordinator
+E0367,Operations,Nashville,Store Manager
+E0368,Operations,Orlando,Store Manager
+E0369,Operations,Denver,Operations Coordinator
+E0370,Operations,Denver,Store Manager
+E0371,Operations,Lincolnshire,Store Manager
+E0372,Operations,Nashville,Store Manager
+E0373,Operations,Orlando,Operations Coordinator
+E0374,Operations,Chicago HQ,Operations Coordinator
+E0375,Operations,Denver,Operations Coordinator
+E0376,Operations,Nashville,Store Manager
+E0377,Operations,Nashville,Operations Coordinator
+E0378,Operations,Dallas,Store Manager
+E0379,Operations,Lincolnshire,Store Manager
+E0380,Operations,Chicago HQ,Store Manager
+E0381,Operations,Lincolnshire,Store Manager
+E0382,Operations,Chicago HQ,Store Manager
+E0383,Operations,Phoenix,Store Manager
+E0384,Operations,Chicago HQ,Operations Coordinator
+E0385,Operations,Phoenix,Operations Coordinator
+E0386,Operations,Lincolnshire,Operations Coordinator
+E0387,Operations,Phoenix,Store Manager
+E0388,Operations,Lincolnshire,Operations Coordinator
+E0389,Operations,Orlando,Store Manager
+E0390,Operations,Lincolnshire,Store Manager
