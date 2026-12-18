@@ -61,9 +61,9 @@ Assumptions:
 
 ## How to Run
 
-1. Run `sql/01_setup.sql` in a Snowsight worksheet
-2. Load the three CSVs in `data/` into `AI_ADOPTION.RAW`
-3. Run the remaining SQL files in `sql/` in order
+1. Run `01_setup.sql` in a Snowsight worksheet
+2. Load `employees.csv`, `tool_events.csv`, and `agent_conversations.csv` into `AI_ADOPTION.RAW`
+3. Run `02_data_quality.sql`, `03_clean_views.sql`, and `04_metrics.sql` in order
 4. Build the dashboard tiles from the `M_` metric views
 
 ## Tools
